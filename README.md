@@ -122,3 +122,30 @@ The number I quote from this project is 34% to 46%, and I quote the confidence b
 - Test type: A/B, random assignment, 100 users per variant.
 - Primary metric: activation, measured identically in both arms.
 - Reported result: 34% to 46%, +12 points, two-sided p = 0.083.
+
+## The working material in this repo
+
+The write-up above is the argument. These files are the experiment behind it, as a design you can read and statistics you can run. Each row says what the file is and how far it can be trusted.
+
+| File | What it is | Status |
+| --- | --- | --- |
+| [LIMITS.md](LIMITS.md) | What is real, what is missing, and which figures this repo can and cannot reproduce | Statement of record |
+| [design/experiment-design.md](design/experiment-design.md) | The design: hypothesis, unit of randomisation, sample size and what it could detect, metrics, guardrails, decision rule, analysis plan, threats to validity | **Reconstructed** write-up of the design |
+| [design/sample_size.py](design/sample_size.py) | Runnable power and MDE calculation: reproduces the "about 19 points" and "about 22 points" lines, and sizes a test for a 5 point effect | **Reconstructed** |
+| [analysis/ab_test.py](analysis/ab_test.py) | Runnable readout: lift, pooled standard error, z, two-sided and one-sided p, chi-square check, 90% and 95% intervals | **Reconstructed** |
+| [analysis/results_recorded.csv](analysis/results_recorded.csv) | The recorded result as two rows: 34 of 100 and 46 of 100 | Recorded figures |
+| [sql/schema.sql](sql/schema.sql) | The schema the funnel and cohort queries assume | **Assumed** |
+| [sql/funnel_queries.sql](sql/funnel_queries.sql) | Seven parameterised queries: step conversion, conversion by cohort, where users stop, activation by variant, sample ratio check, weekly activation, guardrail readout | **Reconstructed** |
+| [sql/check_queries.py](sql/check_queries.py) | Runs every query against the schema, so a renamed column cannot rot here quietly | Check |
+
+Run all of it:
+
+```bash
+python3 analysis/ab_test.py          # 34% vs 46%, z = 1.73, p = 0.083, both intervals
+python3 design/sample_size.py        # what 100 users per arm could detect
+python3 sql/check_queries.py
+```
+
+`ab_test.py` reproduces the recorded readout exactly: +12.0 points, relative +35.3%, z 1.73, two-sided p 0.083, one-sided 0.042, chi-square 3.00, 95% interval -1.6 to +25.6 points, 90% interval +0.6 to +23.4 points.
+
+The 41% funnel drop cannot be reproduced here, and [LIMITS.md](LIMITS.md) says why: the Mixpanel export is not in my records.
