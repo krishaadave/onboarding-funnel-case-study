@@ -126,3 +126,5 @@ The number I quote from this project is 34% to 46%, and I quote the confidence b
 ## GitHub description
 
 A case study of an onboarding funnel: a 41% drop at identity verification, a 3 step redesign, and an A/B test that moved activation from 34% to 46% (significant at 90%, not 95%).
+
+Related: [support-copilot-case-study](https://github.com/krishaadave/support-copilot-case-study) is the other case study in this account, and [setu-visit-closeout](https://github.com/krishaadave/setu-visit-closeout) is the voice-first product work.
