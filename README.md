@@ -21,6 +21,11 @@ I pulled the funnel step by step in Mixpanel, then read it again by cohort. The 
 
 Identity verification came out of that as the step to work on: **41% of the users who reached it did not continue**.
 
+![Onboarding funnel with the drop at identity verification](design/funnel.svg)
+
+*The funnel with the drop at identity verification. The steps are drawn without widths on purpose: per-step counts are not in my records. The 41% is the recorded figure, and 34% is the control arm's activation in the A/B test ([analysis/results_recorded.csv](analysis/results_recorded.csv)).*
+
+
 The diagnosis is correlational. The funnel says where people leave, not why. The 41% is a measurement of behaviour, and the reason behind it had to be tested.
 
 ## The hypothesis
@@ -49,6 +54,12 @@ The sample size is the most important line in this section. 100 per arm is small
 
 - Absolute lift: **+12 percentage points** (46% minus 34%).
 - Relative lift: **+35.3%** (12 divided by 34).
+- Relative lift: **+35.3%** (12 divided by 34).
+
+![Activation by arm with both intervals](design/ab-result.svg)
+
+*Activation by arm, with the 90% and 95% intervals for the 12 point difference. The counts are in [analysis/results_recorded.csv](analysis/results_recorded.csv); the intervals are recomputed from them by [analysis/ab_test.py](analysis/ab_test.py).*
+
 
 ## The arithmetic, so a reader can check it
 
