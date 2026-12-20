@@ -12,7 +12,9 @@ From my own experiment records, as the README states them:
 - **An A/B test with 100 users per variant**, random assignment at sign-up.
 - **Activation 34% to 46%**, a +12 point lift, relative +35.3%.
 - **Two-sided p = 0.083**, significant at 90% and not at 95%.
-- **One of two end-to-end experiments** I ran that year.
+- **One of two end-to-end experiments** I ran that year. That is my own account of
+  the year's work: nothing in this repository lets a reader check how many other
+  experiments ran, or who owned them.
 
 ## What is not here
 
