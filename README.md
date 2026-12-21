@@ -19,7 +19,7 @@ I started from the funnel rather than from a theory about why people were leavin
 
 I pulled the funnel step by step in Mixpanel, then read it again by cohort. The funnel shows where users leave. The cohort view is what tells you whether a drop is a product problem or a bad week, because a step that only leaks in one cohort is usually a release, a campaign or a tracking fault rather than a design fault.
 
-Identity verification came out of that as the step to work on: **41% of the users who reached it did not continue**.
+Identity verification came out of that as the step to work on: **41% of the users who reached it did not continue**. That figure is recorded from the Mixpanel funnel and cannot be recomputed from this repo, because the export is not in my records.
 
 ![Onboarding funnel with the drop at identity verification](design/funnel.svg)
 
@@ -40,10 +40,12 @@ The change under test was the flow structure: 3 steps instead of the longer exis
 
 - **Type:** A/B test, random assignment at sign-up, so each user saw one flow only.
 - **Sample:** 100 users per variant, 200 in total.
-- **Primary metric:** activation, measured the same way in both arms.
+- **Primary metric:** activation, measured the same way in both arms. My records define it as the share of new users who finished onboarding and reached the activated state; the event that counts as activated is not defined there.
 - **Reporting bar:** the result is reported at 90% confidence, with the 95% bar stated alongside it, because the effect does not clear 95%.
 
 The sample size is the most important line in this section. 100 per arm is small, and it limits what the test could have found. That is covered in the limits below.
+
+No date is recorded for the test. My records do not hold the period it ran in, only that it was one of two experiments I ran that year.
 
 ## The result
 
@@ -53,7 +55,6 @@ The sample size is the most important line in this section. 100 per arm is small
 | Variant, 3 step flow | 100 | 46 | 46% |
 
 - Absolute lift: **+12 percentage points** (46% minus 34%).
-- Relative lift: **+35.3%** (12 divided by 34).
 - Relative lift: **+35.3%** (12 divided by 34).
 
 ![Activation by arm with both intervals](design/ab-result.svg)
