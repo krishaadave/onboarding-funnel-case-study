@@ -102,6 +102,10 @@ One more point, because it is the first thing a careful reader will spot: the on
 
 With 100 users per arm and a 34% baseline, the smallest effect detectable at 95% confidence with 80% power is about **19 points**, and with 90% power about **22 points**. The observed 12 point lift is well below that. The test was built to catch a large change, not a moderate one.
 
+## What I would do
+
+Ship the three-step flow, because a 12 point lift at 90% on a decision that is cheap to reverse is worth taking, and run a larger test before the effect is quoted as a fact. The risk is that at 100 per arm the test could only catch a 19 point change, so a real 5 to 8 point effect would have been missed and a null result would not settle it. With another month I would rerun at a sample sized to detect a five point effect, and add a 30-day retention readout, because activation without retention counts a user who churns the same as one who stays.
+
 ## Honest limits
 
 - **Small sample.** 100 users per arm. The 12 point difference is about 1.7 standard errors, and p = 0.083 is close to the 0.10 line rather than comfortably past it.
