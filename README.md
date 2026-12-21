@@ -97,7 +97,7 @@ The same test written as a chi-square on the 2x2 table gives chi-square = z squa
 
 The 95% interval crosses zero, so at 95% confidence the data are consistent with no effect. The 90% interval does not cross zero. That is exactly what "significant at 90%, not at 95%" means, and it is why the result is reported with the bar attached instead of as a flat 12 point win.
 
-One more point, because it is the first thing a careful reader will spot: the one-sided p of 0.042 would clear 95% if the test were one-sided. A 90% two-sided test and a 95% one-sided test are the same test here. The bar I reported against was two-sided, because the question was whether the new flow was different, not only whether it was better, so 90% is the correct label.
+One more point, because it is the first thing a careful reader will spot: the one-sided p of 0.042 would clear 95% if the test were one-sided. A 90% two-sided test and a 95% one-sided test are the same test here. The bar reported here is two-sided; my records do not show that it was fixed before the test ran.
 
 **What the test could have detected**
 
