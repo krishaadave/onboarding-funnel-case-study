@@ -118,7 +118,7 @@ Ship the three-step flow, because a 12 point lift at 90% on a decision that is c
 - **Novelty is not ruled out.** Users in a changed flow can behave differently in the first weeks simply because it is new.
 - **The 41% is a where, not a why.** Funnel data localises the leak. It does not explain it.
 
-## What I would do next
+## What I would do next, in order
 
 1. **Re-run with more users.** 1,000 per arm, or a sequential design that stops when the effect is clear, with the primary metric and the 95% bar fixed before launch.
 2. **Add retention as a guardrail.** 30, 60 and 90 day retention alongside activation, so a faster activation that churns is visible.
